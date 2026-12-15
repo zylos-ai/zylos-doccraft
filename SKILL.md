@@ -2,14 +2,11 @@
 name: doccraft
 version: 0.4.0
 description: >-
-  Turn a document (research doc, architecture proposal, 方案文档, report, decision
-  memo) into a beautiful, human-friendly standalone HTML page — conclusion-first
-  information architecture, diagrams, status boards, progressive disclosure, dual
-  theme, mobile-ready. Use when asked for a "可视化版", "美观易懂的版本", "HTML 版",
-  "visual version", "做成网页", "readable version", or when delivering a
-  long/dense document to a human reader who needs to grasp it quickly without
-  losing detail. Also use its reviewable-document profiles when asked for an
-  interactive implementation plan, execution plan, or code-review guide.
+  Turn a document (report, proposal, 方案文档, memo) into a human-friendly
+  standalone HTML page. Use when asked for a "可视化版", "美观易懂的版本", "HTML 版",
+  "visual version", "做成网页" or "readable version", or when delivering a
+  long/dense document to a human reader. Also use when asked for an interactive
+  implementation plan, execution plan, or code-review guide.
 type: utility
 
 upgrade:
@@ -23,6 +20,11 @@ execution:
 # Doccraft
 
 Produce a standalone, self-contained HTML page that a human can skim in 30 seconds, read in minutes, and still drill into for full detail.
+
+## When to use
+
+- Source documents: research docs, architecture proposals, 方案文档, reports, decision memos — turned into a beautiful, human-friendly page.
+- Use it when delivering a long/dense document to a human reader who needs to grasp it quickly without losing detail.
 
 ## Mode Selection
 
